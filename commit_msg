@@ -1,0 +1,7 @@
+feat: initial commit of macroeconomic trends and cycles analysis
+
+- Implement HP filter for OECD GDP and unemployment data processing
+- Add Okun's law coefficient estimation and visualization per country
+- Introduce comparative analysis of GFC and Covid-19 economic shocks
+- Add cross-sectional OLS regression to test WUI impact on Okun's coefficients
+- Automate comprehensive Word report generation with tables and plots

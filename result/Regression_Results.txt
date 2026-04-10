@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:       Okun_Coefficient   R-squared:                       0.088
+Model:                            OLS   Adj. R-squared:                  0.061
+Method:                 Least Squares   F-statistic:                     3.194
+Date:                Thu, 09 Apr 2026   Prob (F-statistic):             0.0831
+Time:                        23:50:59   Log-Likelihood:                -150.45
+No. Observations:                  35   AIC:                             304.9
+Df Residuals:                      33   BIC:                             308.0
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const        -67.6196     18.901     -3.577      0.001    -106.075     -29.164
+Mean_WUI     212.4442    118.865      1.787      0.083     -29.388     454.276
+==============================================================================
+Omnibus:                        5.728   Durbin-Watson:                   0.207
+Prob(Omnibus):                  0.057   Jarque-Bera (JB):                4.905
+Skew:                          -0.916   Prob(JB):                       0.0861
+Kurtosis:                       3.100   Cond. No.                         39.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
